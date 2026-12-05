@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "عمر الجاويش - نظام الحضور والغياب",
+  "short_name": "عمر الجاويش",
+  "description": "نظام الحضور والغياب والدروس للمدرسين",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120c0c",
+  "theme_color": "#120c0c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-1024.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }
+  ]
+}
